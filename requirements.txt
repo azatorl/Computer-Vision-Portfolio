@@ -1,7 +1,6 @@
-# Both projects
+# Core
 numpy
 opencv-python
-matplotlib
 
 # TEKNOFEST air defence
 ultralytics
