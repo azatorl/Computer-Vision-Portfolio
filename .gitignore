@@ -1,25 +1,27 @@
-# IDE and Python caches
-.vscode/
-.idea/
+# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 
-# Local data and generated artifacts
-runs/
-logs/
+# Data, weights and generated output (not published)
+images/
 dataset/
 merged_dataset/
+runs/
+logs/
+models/
 *.pt
 *.onnx
 *.engine
 *.avi
 *.mp4
 *.mkv
-*.db
+*.zip
 
-# Backups and secrets
+# Editors and backups
+.vscode/
+.idea/
 *.bak
 *_bak
 *.full_backup

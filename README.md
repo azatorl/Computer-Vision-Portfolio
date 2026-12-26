@@ -1,43 +1,38 @@
 # Computer Vision Portfolio
 
-**Azat Oral | Mechatronics Engineering | İzmir Kâtip Çelebi University**
+Computer-vision projects by **Azat Oral**, Mechatronics Engineering, İzmir Kâtip Çelebi University: deep-learning detection running live on a robot system, and classical vision measured against ground truth.
 
-## TEKNOFEST 2026 — MİMAS
+## Projects
 
-**Saturn Rocket Team | Computer Vision Developer | 2025–2026**
+### [TEKNOFEST 2026 Air Defence: Vision and Operator Station](teknofest-air-defence/)
 
-I independently contributed to the computer vision work of our multidisciplinary student engineering team, focusing on visual data preparation, image annotation, Python development and machine learning experiments.
+<a href="teknofest-air-defence/"><img src="teknofest-air-defence/media/operator_station.png" width="100%" alt="Operator station"></a>
 
-### My Contributions
+Real-time detection, tracking and friend/foe classification for a student competition team, streamed from a Raspberry Pi camera to a PyQt5 operator station.
 
-- Collected and prepared approximately 12,000 images during the project, as documented in my August 2026 project notes.
-- Worked with CVAT for manual image annotation and dataset preparation.
-- Developed Python and OpenCV utilities for image and video processing.
-- Conducted experiments with YOLO-family models and participated in practical software testing.
-- Collaborated with team members on camera and software integration.
+- 5-class YOLO detector with ByteTrack tracking (FP16, CUDA)
+- HSV-based friend/foe check (red foe, blue friend)
+- About 12,000 images prepared and annotated in CVAT; tools for recording, merging and splitting datasets
+- Operator station with target lock, live statistics, event log, joystick aiming and emergency stop
 
-The project strengthened my experience in dataset engineering, computer vision, experimental machine learning and engineering teamwork. The image count refers to prepared images, not a verified count of final annotated training samples.
+`Python` · `Ultralytics YOLO` · `ByteTrack` · `OpenCV` · `PyQt5` · `FFmpeg` · `Raspberry Pi` · `CVAT`
 
-**Technologies:** Python · OpenCV · CVAT · Ultralytics YOLO · PyTorch · Linux · Raspberry Pi
+### [Drone Landing-Pad Vision](drone-landing-pad/)
 
-### Project Records
+<a href="drone-landing-pad/"><img src="drone-landing-pad/media/detection_examples.jpg" width="100%" alt="Landing-pad detection examples"></a>
 
-Original project materials are retained as historical records. The original custom-trained model checkpoint and its evaluation metrics have not been independently verified. No unverified model accuracy or performance figures are claimed.
+Classical pipeline on simulated stereo drone flights, without trained models.
 
-## Independent Computer Vision Examples
+- Landing-pad detection improved from 44.7 % to **98.7 %** (148 / 150 frames) over four versions
+- Distance to the pad from stereo disparity and from the known pad size
+- Camera trajectory from stereo PnP and monocular visual odometry
 
-| Example | Description |
-| --- | --- |
-| [Canny Edge Detection](examples/image_processing/edge_detection.py) | Classical image processing using OpenCV. |
-| [Offline Video Frame Extraction](examples/video_processing/extract_frames.py) | Export of sampled frames from local video files. |
-| [Software Tests](tests/test_examples.py) | Functional checks using synthetic images and video. |
+`Python` · `OpenCV` · `Hough transform` · `SGBM stereo` · `SIFT` · `PnP / essential matrix`
 
-## Sources & Project Gallery
+## Setup
 
-- [Saturn Havacılık — Official Team Website](https://www.saturnhavacilik.com/)
-- [TEKNOFEST — Official Photo Gallery](https://www.teknofest.org/tr/galeri/resimler/)
-- [OpenCV Documentation](https://docs.opencv.org/)
-- [CVAT Documentation](https://docs.cvat.ai/)
-- [Ultralytics Documentation](https://docs.ultralytics.com/)
+```bash
+pip install -r requirements.txt
+```
 
-The team website and event gallery are external references, not evidence of individual model performance. Project photographs are not reproduced without confirmed permission.
+Each project folder has its own README with details, results and run instructions.
